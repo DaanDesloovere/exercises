@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://v8tqvg3a7foe"]
+
+[ext_resource type="Texture2D" uid="uid://d4hi16cx05for" path="res://Assets/red.webp" id="1_ws2e6"]
+[ext_resource type="Script" path="res://If/1/Scripts/sprite.gd" id="2_4n1ye"]
+
+[node name="Sprite2D" type="Sprite2D"]
+position = Vector2(552, 292)
+texture = ExtResource("1_ws2e6")
+script = ExtResource("2_4n1ye")

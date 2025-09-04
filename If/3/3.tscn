@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://5uollb4doli0"]
+
+[ext_resource type="Texture2D" uid="uid://d4hi16cx05for" path="res://Assets/red.webp" id="1_7ot4i"]
+
+[node name="Movement" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_7ot4i")

@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://q3l17l11o1we"]
+
+[ext_resource type="PackedScene" uid="uid://v8tqvg3a7foe" path="res://Assets/Sprite.tscn" id="1_hytj7"]
+
+[node name="Movement" type="Node2D"]
+
+[node name="Sprite2D" parent="." instance=ExtResource("1_hytj7")]
